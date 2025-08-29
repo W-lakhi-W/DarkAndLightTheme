@@ -1,0 +1,71 @@
+/* -------------------------
+   Themes
+------------------------- */
+.for_light_theme {
+  --primary-color: #2563eb; /* Blue */
+  --secondary-color: #f3f4f6; /* Soft gray background */
+  --font-color: #1f2937; /* Dark gray text */
+  --bg-color: #ffffff; /* White */
+  --heading-color: #111827; /* Headings dark */
+  --accent-color: #0f3460; /* Accent navy */
+}
+
+.for_dark_theme {
+  --primary-color: #60a5fa; /* Light blue */
+  --secondary-color: #1f2937; /* Dark gray */
+  --font-color: #e5e7eb; /* Light text */
+  --bg-color: #111827; /* Near black */
+  --heading-color: #d1d5db; /* Light headings */
+  --accent-color: #9ca3af; /* Gray accent */
+}
+
+footer {
+  background-color: var(--secondary-color);
+  padding: 80px 0;
+  color: var(--font-color);
+}
+
+footer .box {
+  padding: 0 20px;
+}
+
+footer h1 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 800;
+  width: max-content;
+}
+
+footer .logo {
+  color: var(--font-color);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+footer h2 {
+  font-size: 20px;
+}
+
+footer .row {
+  justify-content: center;
+}
+
+footer p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+footer h2 {
+  margin-bottom: 20px;
+}
+
+footer ul {
+  padding: 0;
+}
+
+footer li {
+  margin-bottom: 10px;
+  opacity: 0.5;
+}
